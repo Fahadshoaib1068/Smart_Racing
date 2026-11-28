@@ -1,8 +1,5 @@
 # Smart Racing Championship
  
-Design and Analysis of Algorithms - Section SE-B
-Fahad Shoaib - 24I-3148 (individual submission)
- 
 A 2D top-down racing game that demonstrates 12 algorithm families on a changing road network.
 The player and three deterministic bots race over circuits modelled as graphs. No machine learning is used.
  
